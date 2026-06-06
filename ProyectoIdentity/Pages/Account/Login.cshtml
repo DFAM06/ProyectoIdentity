@@ -1,0 +1,22 @@
+@page
+@model ProyectoIdentity.Pages.Account.LoginModel
+@{
+}
+
+<div>
+    <form method="post">
+        <div>
+            <label>Email</label>
+            <input asp-for="Login.Email" />
+        </div>
+
+        <div>
+            <label>Password</label>
+            <input asp-for="Login.Password" type="password" />
+        </div>
+
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <button type="submit">Login</button>
+    </form>
+</div>
